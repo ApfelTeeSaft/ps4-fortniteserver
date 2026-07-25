@@ -4,5 +4,5 @@
 - if you want to play 3.5 just play on raider or sum
 - based on raider
 - brought to you by Transtech inc
-- build using openorbis and patch eboot to load the generated rpx at runtime
-- start with sceKernelLoadStartModule and parse /data/homebrew/PS4GS.rpx
+- build using openorbis and patch eboot to load the generated pry at runtime
+- start with sceKernelLoadStartModule and parse /data/homebrew/PS4GS.prx
